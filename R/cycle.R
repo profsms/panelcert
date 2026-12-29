@@ -1,6 +1,6 @@
 # =============================================================================
 # Paper A / JBES - exact inference under concentrated identifying variation
-# SOURCE: "Exact Inference in Fixed-Effect Regressions with
+# SOURCE: "Cyclical Tendencies in Fixed-Effect Regressions with
 # Concentrated Identifying Variation".
 #
 # The diffuse companion's Gaussian limits require lambda_n = max_i Xt_i^2/V_n
